@@ -1,8 +1,17 @@
+> [!CAUTION]
+> ## ⚠️ This is a legacy repository. It is deprecated.
+>
+> 🚫 **Do not start new projects with `stream-chat-swift-ai`.**
+>
+> ✅ **Use the `StreamChatAI` library of [`stream-chat-swift`](https://github.com/GetStream/stream-chat-swift#ai-components) instead.** The AI components now ship with the Stream Chat iOS SDK, and new work happens there.
+>
+> 🔁 **Already using `stream-chat-swift-ai`?** Replace this package with [`stream-chat-swift`](https://github.com/GetStream/stream-chat-swift) and add its `StreamChatAI` library. The import stays `import StreamChatAI`. The [docs](https://getstream.io/chat/docs/sdk/ios/ai-integrations/overview/) describe the current API.
+
 ![Integrating Stream Chat with AI](/assets/repo_cover.png)
 
-# [Swift UI](https://getstream.io/tutorials/ios-chat/) AI components for Stream Chat
+# Legacy [Swift UI](https://getstream.io/tutorials/ios-chat/) AI components for Stream Chat
 
-This official repository for Stream Chat's UI components is designed specifically for AI-first applications written in Swift UI. When paired with our real-time [Chat API](https://getstream.io/chat/), it makes integrating with and rendering responses from LLM providers such as ChatGPT, Gemini, Anthropic or any custom backend easier by providing rich with out-of-the-box components able to render Markdown, Code blocks, tables, thinking indicators, images, etc.
+This legacy repository for Stream Chat's UI components is designed specifically for AI-first applications written in Swift UI. When paired with our real-time [Chat API](https://getstream.io/chat/), it makes integrating with and rendering responses from LLM providers such as ChatGPT, Gemini, Anthropic or any custom backend easier by providing rich with out-of-the-box components able to render Markdown, Code blocks, tables, thinking indicators, images, etc.
 
 To start, this library includes the following components which assist with this task:
 - `StreamingMessageView` - a component that is able to render text, markdown and code in real-time, using character-by-character animation, similar to ChatGPT.
@@ -15,7 +24,7 @@ To start, this library includes the following components which assist with this 
 - `AIToolApprovalView` - asks the person a tool call waits for whether it may run, such as sharing their location, from the question on its `ai_tool_call` step.
 - `AIOnDeviceModel` - Apple's on-device model, for answering when your agent can't: the person is offline, or the agent reached its usage limit.
 
-Our team plans to keep iterating and adding more components over time. If there's a component you use every day in your apps and would like to see added, please open an issue and we will try to add it 😎.
+New components are added to the `StreamChatAI` library of [`stream-chat-swift`](https://github.com/GetStream/stream-chat-swift#ai-components). If there's a component you would like to see, please open an issue there.
 
 ## 🛠️ Installation
 
